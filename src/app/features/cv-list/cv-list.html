@@ -1,0 +1,12 @@
+<div class="cv-list">
+  @for (cv of cvs$ | async; track cv.id) {
+    <div
+      class="cv-row"
+      [class.selected]="cv.id === (selectedCv$ | async)?.id"
+      (click)="select(cv)"
+    >
+      <span>{{ cv.firstname }} {{ cv.name }}</span>
+      <button type="button" (click)="embaucher(cv, $event)">Embaucher</button>
+    </div>
+  }
+</div>

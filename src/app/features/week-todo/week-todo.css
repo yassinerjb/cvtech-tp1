@@ -1,0 +1,11 @@
+.week-todo {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+
+.day-column h4 {
+  margin: 0 0 4px;
+  text-align: center;
+}

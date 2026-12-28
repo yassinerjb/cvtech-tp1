@@ -1,0 +1,18 @@
+<div class="todo-widget">
+  <label>Name :</label>
+  <input type="text" [(ngModel)]="name" />
+
+  <label>Content :</label>
+  <input type="text" [(ngModel)]="content" />
+
+  <button type="button" (click)="addTodo()">Add Todo</button>
+
+  <ul class="todo-items">
+    @for (todo of todos$ | async; track todo.id) {
+      <li>
+        <b>{{ todo.name }}</b> — {{ todo.content }}
+        <button type="button" (click)="removeTodo(todo.id)">x</button>
+      </li>
+    }
+  </ul>
+</div>

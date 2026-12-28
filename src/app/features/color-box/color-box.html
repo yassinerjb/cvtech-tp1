@@ -1,0 +1,10 @@
+<div class="color-box" [style.backgroundColor]="color"></div>
+
+<input
+  #colorInput
+  type="text"
+  placeholder="ex: red, #00ff00, rgb(0,0,255)..."
+  (input)="updateColor(colorInput)"
+/>
+
+<button type="button" (click)="resetColor()">Réinitialiser</button>

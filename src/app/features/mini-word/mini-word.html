@@ -1,0 +1,18 @@
+<div class="mini-word">
+  <h3>Mini Word</h3>
+
+  <div class="controls">
+    <input type="color" [(ngModel)]="color" />
+    <input type="number" [(ngModel)]="fontSize" min="8" max="72" />
+    <select [(ngModel)]="font">
+      @for (f of fonts; track f) {
+        <option [value]="f">{{ f }}</option>
+      }
+    </select>
+  </div>
+
+  <p [ngStyle]="paragraphStyle">
+    Ceci est un paragraphe de test pour le Mini Word. Changez la couleur, la taille et la police
+    ci-dessus pour voir l'effet en direct.
+  </p>
+</div>

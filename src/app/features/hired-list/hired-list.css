@@ -1,0 +1,18 @@
+.hired-list {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 12px 16px;
+  max-width: 320px;
+}
+
+.hired-list ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.hired-list .empty {
+  color: #888;
+  font-style: italic;
+  list-style: none;
+  margin-left: -18px;
+}

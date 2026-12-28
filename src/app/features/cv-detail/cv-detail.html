@@ -1,0 +1,10 @@
+@if (selectedCv$ | async; as cv) {
+  <div class="cv-detail">
+    <h3>{{ cv.firstname }} {{ cv.name }}</h3>
+    <p><b>Age :</b> {{ cv.age }}</p>
+    <p><b>Cin :</b> {{ cv.cin }}</p>
+    <p><b>Job :</b> {{ cv.job }}</p>
+  </div>
+} @else {
+  <p class="cv-detail-empty">Cliquez sur un Cv dans la liste pour voir ses détails.</p>
+}

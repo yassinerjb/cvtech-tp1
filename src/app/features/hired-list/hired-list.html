@@ -1,0 +1,10 @@
+<div class="hired-list">
+  <h4>Cvs embauchés ({{ (hired$ | async)?.length ?? 0 }})</h4>
+  <ul>
+    @for (cv of hired$ | async; track cv.id) {
+      <li>{{ cv.firstname }} {{ cv.name }} — {{ cv.job }}</li>
+    } @empty {
+      <li class="empty">Aucun Cv embauché pour le moment.</li>
+    }
+  </ul>
+</div>

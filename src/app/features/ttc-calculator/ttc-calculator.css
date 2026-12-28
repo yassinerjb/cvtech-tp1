@@ -1,0 +1,40 @@
+.ttc-calculator {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 16px;
+  max-width: 600px;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+.field input {
+  width: 100px;
+}
+
+.result {
+  flex: 1;
+  padding: 10px;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.result.unit {
+  background-color: #dbeafe;
+}
+
+.result.total {
+  background-color: #dcfce7;
+}
+
+.result.discount {
+  background-color: #fee2e2;
+}
